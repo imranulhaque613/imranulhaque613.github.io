@@ -194,7 +194,7 @@ window.SITE = {
     { label: "Phone",    value: "01741883046",              copy: "01741883046",              href: "tel:+8801741883046" },
     { label: "WhatsApp", value: "+880 1814 146948",         copy: "+8801814146948",           href: "https://wa.me/8801814146948" },
     { label: "LinkedIn", value: "linkedin.com/in/imranul-haque-490a1b436", copy: "https://www.linkedin.com/in/imranul-haque-490a1b436", href: "https://www.linkedin.com/in/imranul-haque-490a1b436" },
-    { label: "GitHub",   value: "github.com/mr-imran-haq",  copy: "https://github.com/mr-imran-haq", href: "https://github.com/mr-imran-haq" },
+    { label: "GitHub",   value: "github.com/imranulhaque613",  copy: "https://github.com/imranulhaque613", href: "https://github.com/imranulhaque613" },
     { label: "Facebook", value: "facebook.com/share/19fyM5MXXn", copy: "https://www.facebook.com/share/19fyM5MXXn/?mibextid=wwXIfr", href: "https://www.facebook.com/share/19fyM5MXXn/?mibextid=wwXIfr" }
   ]
 };
