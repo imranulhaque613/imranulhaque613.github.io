@@ -185,7 +185,7 @@ window.SITE = {
 
   /* ---- 6. RESUME --------------------------------------------------------
      Replace cv.pdf (and cv-preview.png) with a new version to update it.   */
-  resume: { file: "cv.pdf", preview: "cv-preview.png", downloadName: "Imranul-Haque-CV.pdf" },
+  resume: { file: "cv.pdf", preview: "cv-preview.png", downloadName: "MD-Imranul-Haque-CV.pdf" },
 
   /* ---- 7. CONTACT -------------------------------------------------------  */
   github: "https://github.com/mr-imran-haq",
