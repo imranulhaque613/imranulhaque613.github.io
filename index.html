@@ -41,7 +41,7 @@
       "name": "Daffodil International University"
     },
     "sameAs": [
-      "https://github.com/imranulhaque613",
+      "https://github.com/mr-imran-haq",
       "https://www.linkedin.com/in/imranul-haque-490a1b436"
     ],
     "knowsAbout": [
@@ -970,7 +970,9 @@ a.chip { text-decoration: none; cursor: pointer; }
   }
   var rows = $('rows');
   (S.contacts || []).forEach(function (c) {
-    var val = h('span', { class: 'val', text: c.value });
+    // Make the displayed contact value itself clickable (especially the email address).
+    var val = h('a', { class: 'val', href: safe(c.href), text: c.value, 'aria-label': 'Open ' + c.label });
+    if (/^https:/.test(c.href || '')) { val.setAttribute('target', '_blank'); val.setAttribute('rel', 'noopener'); }
     var copy = h('button', { class: 'tool', type: 'button', 'aria-label': 'Copy ' + c.label });
     copy.innerHTML = COPY;
     copy.addEventListener('click', function () {
