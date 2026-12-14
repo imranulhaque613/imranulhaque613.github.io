@@ -184,8 +184,8 @@ window.SITE = {
   },
 
   /* ---- 6. RESUME --------------------------------------------------------
-     Replace cv.pdf (and cv-preview.png) with a new version to update it.   */
-  resume: { file: "cv.pdf", preview: "cv-preview.png", downloadName: "MD-Imranul-Haque-CV.pdf" },
+     Replace MD-Imranul-Haque-CV.pdf (and cv-preview.png) with a new version to update it.   */
+  resume: { file: "MD-Imranul-Haque-CV.pdf", preview: "cv-preview.png", downloadName: "MD-Imranul-Haque-CV.pdf" },
 
   /* ---- 7. CONTACT -------------------------------------------------------  */
   github: "https://github.com/mr-imran-haq",
@@ -193,8 +193,9 @@ window.SITE = {
     { label: "Email",    value: "haque.613imran@gmail.com", copy: "haque.613imran@gmail.com", href: "mailto:haque.613imran@gmail.com" },
     { label: "Phone",    value: "01741883046",              copy: "01741883046",              href: "tel:+8801741883046" },
     { label: "WhatsApp", value: "+880 1814 146948",         copy: "+8801814146948",           href: "https://wa.me/8801814146948" },
-    { label: "LinkedIn", value: "linkedin.com/in/imranul-haque-490a1b436", copy: "https://www.linkedin.com/in/imranul-haque-490a1b436", href: "https://www.linkedin.com/in/imranul-haque-490a1b436" },
+    { label: "LinkedIn", value: "linkedin.com/in/md-imranul-haque-490a1b436", copy: "https://www.linkedin.com/in/md-imranul-haque-490a1b436", href: "https://www.linkedin.com/in/md-imranul-haque-490a1b436" },
     { label: "GitHub",   value: "github.com/mr-imran-haq",  copy: "https://github.com/mr-imran-haq", href: "https://github.com/mr-imran-haq" },
-    { label: "Facebook", value: "facebook.com/share/19fyM5MXXn", copy: "https://www.facebook.com/share/19fyM5MXXn/?mibextid=wwXIfr", href: "https://www.facebook.com/share/19fyM5MXXn/?mibextid=wwXIfr" }
+    { label: "Facebook", value: "facebook.com/share/1KmPXq6d5W", copy: "https://www.facebook.com/share/1KmPXq6d5W/", href: "https://www.facebook.com/share/1KmPXq6d5W/" },
+    { label: "Instagram", value: "instagram.com/mr.imran_haq46", copy: "https://www.instagram.com/mr.imran_haq46/", href: "https://www.instagram.com/mr.imran_haq46/" }
   ]
 };
