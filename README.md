@@ -34,7 +34,5 @@ Hi, I'm MD Imranul Haque (Imranul Haque). I build software in Python, JavaScript
 - **[Movie Recommender](https://github.com/mr-imran-haq/movie-recommender)**: hybrid movie recommendation system in Python with TF-IDF, collaborative filtering and matrix factorization.
 - **[Smart Hospital](https://github.com/mr-imran-haq/smart-hospital)**: terminal-based hospital management system in Java with SQLite.
 
-🌐 Website: [imranulhaque613.github.io](https://imranulhaque613.github.io/)
-
 More work is in the Repositories tab.
 
